@@ -1,52 +1,60 @@
+<p align="center">
+  <img src="banner.png" alt="StockVision Banner" width="100%">
+</p>
+
 # 📈 StockVision
 
-A **full-stack stock market simulation and prediction platform** built with **Flask**, **SQLite**, and **Machine Learning**. StockVision enables users to analyze stock trends, predict future prices, manage a virtual investment portfolio, and practice trading in a risk-free environment using virtual capital.
+<p align="center">
 
-> Gain hands-on experience with stock market analysis, portfolio management, and machine learning-powered forecasting—all in one web application.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Yahoo Finance](https://img.shields.io/badge/Yahoo-Finance-6001D2?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+</p>
+
+A full-stack stock market simulation and prediction platform built with **Flask**, **SQLite**, and **Machine Learning**.
+
+StockVision enables users to analyze historical stock trends, generate machine learning-based price predictions, manage a virtual investment portfolio, and practice stock trading in a risk-free environment using virtual capital.
 
 ---
 
-## 📸 Demo
+# 📖 Project Overview
 
-**Live Demo:** *(Add deployment link here if available)*
+StockVision is designed to provide a realistic stock market simulation platform that combines financial data analysis with machine learning-powered forecasting.
 
-### Screenshots
-
-| Home               | Portfolio          |
-| ------------------ | ------------------ |
-| *(Add Screenshot)* | *(Add Screenshot)* |
-
-| Stock Prediction   | Trading Dashboard  |
-| ------------------ | ------------------ |
-| *(Add Screenshot)* | *(Add Screenshot)* |
+The application integrates real-time market data from Yahoo Finance, allowing users to monitor stock performance, predict future prices, manage virtual investments, and gain hands-on experience with stock trading without financial risk.
 
 ---
 
 # ✨ Features
 
-* 📊 Real-time stock data using Yahoo Finance
-* 📈 Machine Learning-based stock price prediction
-* 💼 Virtual portfolio management
-* 💰 Buy and sell stocks with virtual money
-* 🔐 User authentication (Register/Login)
-* 📉 Historical stock price visualization
-* 📋 Transaction history tracking
-* 📱 Responsive and modern user interface
+- Real-time stock market data using Yahoo Finance
+- Machine Learning-based stock price prediction
+- Historical stock trend visualization
+- Virtual portfolio management
+- Buy and sell stocks using virtual capital
+- User authentication and account management
+- Transaction history tracking
+- Responsive web interface
 
 ---
 
 # 🛠 Tech Stack
 
-| Category         | Technologies          |
-| ---------------- | --------------------- |
-| Backend          | Flask                 |
-| Database         | SQLite, SQLAlchemy    |
-| Authentication   | Flask-Login           |
-| Machine Learning | Scikit-learn          |
-| Data Analysis    | Pandas, NumPy         |
-| Data Source      | Yahoo Finance API     |
-| Visualization    | Matplotlib            |
-| Frontend         | HTML, CSS, JavaScript |
+| Category | Technologies |
+|----------|--------------|
+| Backend | Flask |
+| Database | SQLite, SQLAlchemy |
+| Authentication | Flask-Login |
+| Machine Learning | Scikit-learn |
+| Data Processing | Pandas, NumPy |
+| Market Data | Yahoo Finance API |
+| Visualization | Matplotlib |
+| Frontend | HTML, CSS, JavaScript |
 
 ---
 
@@ -61,11 +69,11 @@ A **full-stack stock market simulation and prediction platform** built with **Fl
                   ▼
              Flask Backend
                   │
-      ┌───────────┼───────────┐
-      │           │           │
- Authentication  Portfolio  Prediction
-      │           │           │
-      └───────────┼───────────┘
+      ┌───────────┼────────────┐
+      │           │            │
+ Authentication Portfolio Prediction
+      │           │            │
+      └───────────┼────────────┘
                   │
           SQLite Database
                   │
@@ -75,111 +83,38 @@ A **full-stack stock market simulation and prediction platform** built with **Fl
 
 ---
 
-# 🚀 Key Functionalities
+# 🚀 Core Modules
 
-### 📈 Stock Analysis
+## 📈 Stock Analysis
 
-* View historical stock prices
-* Analyze stock performance
-* Interactive price visualization
-* Real-time market information
+- Historical stock price visualization
+- Market trend analysis
+- Real-time stock information
+- Performance monitoring
 
 ### 🤖 Machine Learning Prediction
 
-* Predict future stock prices
-* Visualize predicted trends
-* Compare historical and predicted values
+- Stock price forecasting
+- Historical vs predicted comparison
+- Trend visualization
 
 ### 💼 Portfolio Management
 
-* Virtual balance of ₹1,00,000
-* Buy and sell stocks
-* Track holdings
-* Monitor portfolio performance
+- Virtual investment balance
+- Buy and sell stocks
+- Holdings management
+- Portfolio performance tracking
 
 ### 🔐 Authentication
 
-* User registration
-* Secure login
-* Personalized portfolio
-* Session management
+- User Registration
+- Secure Login
+- Personalized Portfolio
+- Session Management
 
 ---
 
-# 📂 Project Structure
-
-```text
-StockVision/
-│
-├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-│
-├── templates/
-│   ├── index.html
-│   └── stock.html
-│
-├── static/
-│
-├── database/
-│
-└── docs/
-    └── images/
-```
-
----
-
-# ⚙ Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/harshit-s11/StockVision.git
-cd StockVision
-```
-
-Create a virtual environment
-
-```bash
-python -m venv venv
-```
-
-Activate it
-
-### Windows
-
-```bash
-venv\Scripts\activate
-```
-
-### Linux / macOS
-
-```bash
-source venv/bin/activate
-```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the application
-
-```bash
-python app.py
-```
-
-Open your browser
-
-```text
-http://localhost:5000
-```
-
----
-
-# 📊 Application Workflow
+# 🔄 Application Workflow
 
 ```text
 User Login
@@ -205,38 +140,157 @@ Update Portfolio
 
 ---
 
-# 📦 Dependencies
+# 📂 Project Structure
 
-Major libraries used in this project include:
-
-* Flask
-* Flask-Login
-* Flask-SQLAlchemy
-* Flask-CORS
-* Pandas
-* NumPy
-* Scikit-learn
-* Matplotlib
-* Yahoo Finance API
-
-See `requirements.txt` for the complete dependency list.
-
----
-
-# 🚀 Future Enhancements
-
-* Candlestick charts
-* LSTM-based stock prediction
-* Portfolio analytics dashboard
-* Watchlist functionality
-* News sentiment analysis
-* Email notifications
-* Multi-stock comparison
-* Cloud deployment
+```text
+StockVision/
+│
+├── app.py
+├── banner.png
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── templates/
+│   ├── index.html
+│   └── stock.html
+│
+├── static/
+│
+├── database/
+│
+└── docs/
+    └── images/
+```
 
 ---
 
-# 📄 License
+# 🚀 Getting Started
+
+## Clone the Repository
+
+```bash
+git clone https://github.com/harshit-s11/StockVision.git
+```
+
+---
+
+## Navigate to the Project
+
+```bash
+cd StockVision
+```
+
+---
+
+## Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+### Linux / macOS
+
+```bash
+source venv/bin/activate
+```
+
+---
+
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## Run the Application
+
+```bash
+python app.py
+```
+
+Open your browser and visit:
+
+```text
+http://localhost:5000
+```
+
+---
+
+# 📊 Machine Learning Pipeline
+
+```text
+Historical Stock Data
+          │
+          ▼
+Data Preprocessing
+          │
+          ▼
+Feature Engineering
+          │
+          ▼
+Machine Learning Model
+          │
+          ▼
+Price Prediction
+          │
+          ▼
+Forecast Visualization
+```
+
+---
+
+# 💼 Applications
+
+- Stock Market Education
+- Portfolio Simulation
+- Financial Data Analysis
+- Investment Strategy Practice
+- Machine Learning Demonstration
+- FinTech Learning Platform
+
+---
+
+# 🎯 Learning Outcomes
+
+Through this project, I gained practical experience with:
+
+- Full-Stack Web Development
+- Flask Application Development
+- RESTful Backend Architecture
+- Database Design with SQLite
+- SQLAlchemy ORM
+- User Authentication
+- Machine Learning Integration
+- Financial Data Analysis
+- Data Visualization
+
+---
+
+# 🔮 Future Enhancements
+
+- LSTM-based Deep Learning Prediction
+- Candlestick Charts
+- Portfolio Analytics Dashboard
+- Watchlist Functionality
+- News Sentiment Analysis
+- Email Notifications
+- Multi-stock Comparison
+- Docker Support
+- Cloud Deployment
+- REST API
+
+---
+
+# 📜 License
 
 This project is intended for educational and learning purposes.
 
@@ -246,8 +300,14 @@ This project is intended for educational and learning purposes.
 
 **Harshit Sharma**
 
-B.Tech Computer Science Engineering
+Final-year B.Tech Computer Science Engineering Student
 
 VIT Chennai
 
-GitHub: https://github.com/harshit-s11
+🔗 GitHub: https://github.com/harshit-s11
+
+🔗 LinkedIn: https://linkedin.com/in/harshit-sharma24
+
+---
+
+⭐ If you found this repository useful, consider giving it a star.
